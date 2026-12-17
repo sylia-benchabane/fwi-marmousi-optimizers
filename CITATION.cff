@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "2-D Acoustic Full-Waveform Inversion on Marmousi: Adam vs L-BFGS-B vs Steepest Descent"
+type: software
+authors:
+  - family-names: Benchabane
+    given-names: Sylia
+license: MIT
+repository-code: "https://github.com/sylia-benchabane/fwi-marmousi-optimizers"
